@@ -239,8 +239,6 @@ public class MainActivity extends AppCompatActivity {
                 updateSelectedCell();
             });
             numberButtons[i - 1] = btn;
-    }
-}
         }
     }
 
