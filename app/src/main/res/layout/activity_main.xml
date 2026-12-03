@@ -1,15 +1,63 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
     tools:context=".MainActivity">
 
     <TextView
+        android:id="@+id/tvTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"
         android:text="Sudoku Game"
-        android:layout_centerInParent="true"
-        android:textSize="24sp" />
+        android:textSize="24sp"
+        android:textStyle="bold" />
 
-</RelativeLayout>
+    <Spinner
+        android:id="@+id/spinnerDifficulty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp" />
+
+    <TableLayout
+        android:id="@+id/tableLayoutBoard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:background="#000000"
+        android:padding="2dp" />
+
+    <GridLayout
+        android:id="@+id/gridLayoutNumbers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:columnCount="5"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/btn1" android:layout_width="60dp" android:layout_height="60dp" android:text="1" />
+        <Button android:id="@+id/btn2" android:layout_width="60dp" android:layout_height="60dp" android:text="2" />
+        <Button android:id="@+id/btn3" android:layout_width="60dp" android:layout_height="60dp" android:text="3" />
+        <Button android:id="@+id/btn4" android:layout_width="60dp" android:layout_height="60dp" android:text="4" />
+        <Button android:id="@+id/btn5" android:layout_width="60dp" android:layout_height="60dp" android:text="5" />
+        <Button android:id="@+id/btn6" android:layout_width="60dp" android:layout_height="60dp" android:text="6" />
+        <Button android:id="@+id/btn7" android:layout_width="60dp" android:layout_height="60dp" android:text="7" />
+        <Button android:id="@+id/btn8" android:layout_width="60dp" android:layout_height="60dp" android:text="8" />
+        <Button android:id="@+id/btn9" android:layout_width="60dp" android:layout_height="60dp" android:text="9" />
+        <Button android:id="@+id/btnDelete" android:layout_width="60dp" android:layout_height="60dp" android:text="X" />
+
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnNewGame"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="New Game" />
+
+</LinearLayout>
