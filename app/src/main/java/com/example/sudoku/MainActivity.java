@@ -191,7 +191,7 @@ public class MainActivity extends AppCompatActivity {
     private boolean isValidSudoku() {
         return true;
     }
-    }
+
     private void setupBoard() {
         tableLayoutBoard.removeAllViews();
         tableLayoutBoard.setWeightSum(9f);
