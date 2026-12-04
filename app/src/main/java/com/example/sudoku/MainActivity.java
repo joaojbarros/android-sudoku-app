@@ -188,8 +188,8 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void animateCellUpdate(TextView cell) {
-        ObjectAnimator scaleX = ObjectAnimator.ofFloat(cell, \"scaleX\", 1f, 1.2f, 1f);
-        ObjectAnimator scaleY = ObjectAnimator.ofFloat(cell, \"scaleY\", 1f, 1.2f, 1f);
+        ObjectAnimator scaleX = ObjectAnimator.ofFloat(cell, "scaleX", 1f, 1.2f, 1f);
+        ObjectAnimator scaleY = ObjectAnimator.ofFloat(cell, "scaleY", 1f, 1.2f, 1f);
         AnimatorSet set = new AnimatorSet();
         set.playTogether(scaleX, scaleY);
         set.setDuration(300);
@@ -198,7 +198,7 @@ public class MainActivity extends AppCompatActivity {
 
     private void animateGridEntrance() {
         tableLayoutBoard.setAlpha(0f);
-        ObjectAnimator alpha = ObjectAnimator.ofFloat(tableLayoutBoard, \"alpha\", 0f, 1f);
+        ObjectAnimator alpha = ObjectAnimator.ofFloat(tableLayoutBoard, "alpha", 0f, 1f);
         alpha.setDuration(600);
         alpha.setInterpolator(new AccelerateDecelerateInterpolator());
         alpha.start();
@@ -206,7 +206,7 @@ public class MainActivity extends AppCompatActivity {
 
     private void giveRandomHint() {
         if (hintsRemaining <= 0) {
-            Toast.makeText(this, \"Sem dicas restantes!\", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Sem dicas restantes!", Toast.LENGTH_SHORT).show();
             return;
         }
 
@@ -230,7 +230,7 @@ public class MainActivity extends AppCompatActivity {
         
         TextView cell = cellViews[r][c];
         cell.setText(String.valueOf(board[r][c]));
-        cell.setTextColor(Color.parseColor(\"#FF9800\")); 
+        cell.setTextColor(Color.parseColor("#FF9800")); 
         animateCellUpdate(cell);
 
         hintsRemaining--;
@@ -239,7 +239,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void updateHintButtonText() {
-        btnHint.setText(\"Dica (\" + hintsRemaining + \")\");
+        btnHint.setText("Dica (" + hintsRemaining + ")");
     }
 
     private void solveGame() {
@@ -254,11 +254,11 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void animateWin() {
-        ObjectAnimator rotation = ObjectAnimator.ofFloat(tableLayoutBoard, \"rotationY\", 0f, 360f);
+        ObjectAnimator rotation = ObjectAnimator.ofFloat(tableLayoutBoard, "rotationY", 0f, 360f);
         rotation.setDuration(1000);
         rotation.setInterpolator(new BounceInterpolator());
         rotation.start();
-        Toast.makeText(this, \"Parabéns! Jogo Resolvido!\", Toast.LENGTH_LONG).show();
+        Toast.makeText(this, "Parabéns! Jogo Resolvido!", Toast.LENGTH_LONG).show();
     }
 
     private void checkWinCondition() {
@@ -286,14 +286,6 @@ public class MainActivity extends AppCompatActivity {
             selectedCol = col;
             cellViews[selectedRow][selectedCol].setBackgroundResource(R.drawable.cell_selected_background);
             animateCellUpdate(cellViews[selectedRow][selectedCol]);
-
-            showOptionsDialog();
         }
-    }
-
-    private void showOptionsDialog() {
-        // Implementação simplificada: um clique na célula abre um Dialog fictício para inserir número.
-        // Como o teclado numérico não foi totalmente estilizado, simularemos a inserção.
-        // Para uma UX mais ousada, aqui chamaremos um seletor numérico personalizado.
     }
 }
