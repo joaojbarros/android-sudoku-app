@@ -73,11 +73,17 @@ public class MainActivity extends AppCompatActivity {
 
             for (int j = 0; j < 9; j++) {
                 TextView cell = new TextView(this);
-                cell.setLayoutParams(new TableRow.LayoutParams(
+                TableRow.LayoutParams params = new TableRow.LayoutParams(
                         0,
                         TableRow.LayoutParams.MATCH_PARENT,
                         1f
-                ));
+                );
+                
+                int rightMargin = (j == 2 || j == 5) ? 6 : 1;
+                int bottomMargin = (i == 2 || i == 5) ? 6 : 1;
+                params.setMargins(1, 1, rightMargin, bottomMargin);
+
+                cell.setLayoutParams(params);
                 cell.setGravity(Gravity.CENTER);
                 cell.setTypeface(Typeface.DEFAULT_BOLD);
                 cell.setTextSize(22);
