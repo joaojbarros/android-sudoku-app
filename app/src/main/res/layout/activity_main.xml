@@ -46,7 +46,7 @@
         app:layout_constraintTop_toBottomOf="@+id/spinnerDifficulty" />
 
     <GridLayout
-        android:id="@+id/gridLayoutNumbers"
+        android:id="@+id/numberPad"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="24dp"
