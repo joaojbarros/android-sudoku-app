@@ -1,8 +1,10 @@
 package com.example.sudoku;
 
 import android.graphics.Color;
+import android.graphics.Typeface;
 import android.os.Bundle;
 import android.view.Gravity;
+import android.view.View;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.GridLayout;
@@ -77,7 +79,8 @@ public class MainActivity extends AppCompatActivity {
                         1f
                 ));
                 cell.setGravity(Gravity.CENTER);
-                cell.setTextSize(20);
+                cell.setTypeface(Typeface.DEFAULT_BOLD);
+                cell.setTextSize(22);
                 cell.setTextColor(Color.BLACK);
                 cell.setBackgroundResource(R.drawable.cell_background);
                 cell.setPadding(0, 0, 0, 0);
